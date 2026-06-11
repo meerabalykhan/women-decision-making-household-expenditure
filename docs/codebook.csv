@@ -1,0 +1,93 @@
+Variable,Analytical Role,Source Label / Description,Type,Non-missing Observations
+hhcode,Raw survey / derived variable,,float64,184570
+province,Control variable,,int8,184570
+region,Control variable,,int8,184570
+head_gender,Control variable,sex,float64,30119
+head_age,Raw survey / derived variable,age in complete year,float64,30119
+head_maritalstatus,Raw survey / derived variable,marital status,float64,30119
+head_emp,Raw survey / derived variable,what is the employment status of?,float64,30113
+head_edu,Control variable,what was the highest grade completed at the last school/institution?,float64,18392
+hhsize,Control variable,,float32,30119
+child_under15,Raw survey / derived variable,,float32,30119
+elder_above64,Raw survey / derived variable,,float32,30119
+working_age_member,Raw survey / derived variable,,float32,30119
+s2bq05,Raw survey / derived variable,what was the highest grade completed at the last school/institution?,float64,57167
+edu,Raw survey / derived variable,,float32,57167
+edu_cat,Control variable,,float32,56519
+s4aq04,Control variable,at what age did you get married for the first time?,float64,27816
+AFM_cat,Raw survey / derived variable,,float32,27816
+s1aq03,Raw survey / derived variable,sex,float64,184564
+s1aq51,Raw survey / derived variable,age in complete year,float64,184564
+s1aq06,Raw survey / derived variable,marital status,float64,184564
+s1bq02,Raw survey / derived variable,what is the employment status of?,float64,134461
+emp_status,Control variable,,float32,134461
+heademp_status,Control variable,,float32,30113
+x_y,Control variable,total income (x+y),float64,12084
+z_e,Control variable,total expenditure (z+e) ,float64,12119
+income_quintile,Raw survey / derived variable,5 quantiles of x_y,float64,12084
+total_exp,Raw survey / derived variable,,float32,30119
+total_expd,Raw survey / derived variable,,float32,12119
+totalfood_exp,Raw survey / derived variable,,float32,30119
+totaledu_exp,Raw survey / derived variable,,float32,30119
+education_exp,Raw survey / derived variable,,float32,30119
+stationary_exp,Raw survey / derived variable,,float32,30119
+health_exp,Raw survey / derived variable,,float32,30119
+clothingfootwear_exp,Raw survey / derived variable,,float32,30119
+recreation_exp,Raw survey / derived variable,,float32,30119
+tobacco_exp_annual,Raw survey / derived variable,,float32,30119
+exp_dairy_annual,Raw survey / derived variable,,float32,30119
+exp_poultry_annual,Raw survey / derived variable,,float32,30119
+exp_produce_annual,Raw survey / derived variable,,float32,30119
+exp_sweets_annual,Raw survey / derived variable,,float32,30119
+breads_exp_annual,Raw survey / derived variable,,float32,30119
+exp_oil_annual,Raw survey / derived variable,,float32,30119
+exp_miscellaneous_annual,Raw survey / derived variable,,float32,30119
+eatout_exp_annual,Raw survey / derived variable,,float32,30119
+breads_foodshare,Raw survey / derived variable,,float32,30098
+eatout_foodshare,Raw survey / derived variable,,float32,30098
+produce_foodshare_,Raw survey / derived variable,,float32,30098
+poultry_foodshare,Raw survey / derived variable,,float32,30098
+dairy_foodshare,Raw survey / derived variable,,float32,30098
+sweets_foodshare,Raw survey / derived variable,,float32,30098
+oil_foodshare,Raw survey / derived variable,,float32,30098
+miscellaneous_foodshare,Raw survey / derived variable,,float32,30098
+bread_totalshare,Raw survey / derived variable,,float32,12119
+eatout1_totalshare,Raw survey / derived variable,,float32,12119
+produce1_totalshare,Raw survey / derived variable,,float32,12119
+poultry1_totalshare,Raw survey / derived variable,,float32,12119
+dairy1_totalshare,Raw survey / derived variable,,float32,12119
+sweets1_totalshare,Raw survey / derived variable,,float32,12119
+oil1_totalshare,Raw survey / derived variable,,float32,12119
+miscellaneous1_totalshare,Raw survey / derived variable,,float32,12119
+clothingfootwear1_totalshare,Dependent variable / budget share,,float32,12119
+recreation1_totalshare,Dependent variable / budget share,,float32,12119
+health1_totalshare,Dependent variable / budget share,,float32,12119
+tobacco1_totalshare,Dependent variable / budget share,,float32,12119
+education1_totalshare,Dependent variable / budget share,,float32,12119
+dependent,Raw survey / derived variable,,float32,30119
+dep_ratio,Control variable,,float32,25524
+adults,Raw survey / derived variable,,float32,30119
+AE,Raw survey / derived variable,,float32,30119
+AETE,Raw survey / derived variable,,float32,12119
+breadshare_AE,Raw survey / derived variable,,float32,12119
+eatoutshare_AE,Raw survey / derived variable,,float32,12119
+produceshare_AE,Raw survey / derived variable,,float32,12119
+poultryshare_AE,Raw survey / derived variable,,float32,12119
+dairyshare_AE,Raw survey / derived variable,,float32,12119
+sweetshare_AE,Raw survey / derived variable,,float32,12119
+oilshare_Ae,Raw survey / derived variable,,float32,12119
+miscshare_AE,Raw survey / derived variable,,float32,12119
+clothingshare_AE,Raw survey / derived variable,,float32,12119
+healthshare_AE,Raw survey / derived variable,,float32,12119
+educationshare_AE,Raw survey / derived variable,,float32,12119
+recreationshare_AE,Raw survey / derived variable,,float32,12119
+foodshare_AE,Dependent variable / budget share,,float32,12119
+decision_edu,Women empowerment measure,,float32,41428
+decision_emp,Women empowerment measure,,float32,41428
+decision_marriage,Women empowerment measure,,float32,41428
+decision_food,Women empowerment measure,,float32,41428
+decision_clothing,Women empowerment measure,,float32,41428
+decision_medical,Women empowerment measure,,float32,41428
+decision_recreation,Women empowerment measure,,float32,41428
+empowerment_score,Women empowerment measure,Women's empowerment score (0-7),float32,184570
+empowerment_cat,Women empowerment measure,,float32,184570
